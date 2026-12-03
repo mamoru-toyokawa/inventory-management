@@ -6,12 +6,7 @@ import { loadAppData } from '../persistence/loadAppData';
 export function AppDataProvider({ children }){
     const [initialLoad] = useState(() => loadAppData());
 
-    const [appData, setAppData] = useState(
-        initialLoad.status === "invalid" ?
-        null 
-        :
-        initialLoad.data
-    );
+    const [appData, setAppData] = useState(initialLoad.data);
 
     const [loadStatus, setLoadStatus] = useState(initialLoad.status);
 

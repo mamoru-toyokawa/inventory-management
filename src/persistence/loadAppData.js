@@ -6,6 +6,7 @@ export function loadAppData(){
     try{
         const savedData = localStorage.getItem(STORAGE_KEY)
             
+// if saveData exists //  
         if(savedData !== null) {
                     
             const parsedData = JSON.parse(savedData);

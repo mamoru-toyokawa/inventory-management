@@ -21,19 +21,19 @@ function AppLayout () {
             <header className="app-header">
                 <nav className="app-nav">
                     <Link to="/" className="nav-link">
-                        <House className="icon-for-mobile"/>
+                        <House size={24} className="icon-for-mobile"/>
                         <p>ホーム</p>
                     </Link>
                     <Link to="/registration" className="nav-link">
-                        <PenLine className="icon-for-mobile"/>
+                        <PenLine size={24} className="icon-for-mobile"/>
                         <p>登録</p>
                     </Link>
                     <Link to="/inventoryManagement" className="nav-link">
-                        <FileText className="icon-for-mobile"/>
+                        <FileText size={24} className="icon-for-mobile"/>
                         <p>在庫管理</p>
                     </Link>
                     <Link to="/delete" className="nav-link">
-                        <Trash className="icon-for-mobile"/>
+                        <Trash size={24} className="icon-for-mobile"/>
                         <p>削除</p>
                     </Link>
                 </nav>
