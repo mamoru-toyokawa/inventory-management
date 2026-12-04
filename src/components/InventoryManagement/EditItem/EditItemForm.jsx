@@ -160,7 +160,7 @@ function EditItemForm({ selectedItem, handleSave }){
                         checked={userInput.replenishmentMethod === "PURCHASE"}
                         onChange={handleChange}
                     />
-                    <label htmlFor="replenishmentmethod-order-edit">買い出し</label>
+                    <label htmlFor="replenishmentmethod-purchase-edit">買い出し</label>
                 </div>                
             </fieldset>
 
