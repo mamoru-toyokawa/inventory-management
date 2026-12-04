@@ -103,7 +103,7 @@ contextは主に２種類のデータで使用されています。
 リポジトリをクローンします。
 
 ```bash
-git clone https://github.com/Mamo2042-stack/inventory-management.git
+git clone https://github.com/mamoru-toyokawa/inventory-management.git
 cd inventory-management
 ```
 
